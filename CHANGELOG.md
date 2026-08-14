@@ -1,3 +1,8 @@
+## Pending
+
+- Fixed an issue where an empty condition to a to-one backward relation
+  incorrectly applied an existence constraint.
+
 ## 3.0.2 - 2026-07-08
 
 - Fixed issue where `@foreignKey` smart tags on composite types were not
