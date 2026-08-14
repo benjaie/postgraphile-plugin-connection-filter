@@ -6219,13 +6219,13 @@ exports[`emptyArrayInput.graphql 1`] = `
       "totalCount": 5,
     },
     "logical_not_and_empty": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "logical_not_or_empty": {
       "totalCount": 5,
     },
     "logical_or_empty": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
   },
 }
@@ -6378,7 +6378,7 @@ exports[`nullAndEmptyAllowed.graphql 1`] = `
       "totalCount": 5,
     },
     "backward_name_equalTo_null_in_or": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "backward_name_equalTo_null_or_text_equalTo_Test_or_int4_equalTo_4": {
       "totalCount": 2,
@@ -6819,10 +6819,10 @@ exports[`nullAndEmptyAllowed.graphql 1`] = `
       "totalCount": 5,
     },
     "o": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "p": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "q": {
       "totalCount": 5,
@@ -9097,7 +9097,7 @@ exports[`relations.graphql 1`] = `
       ],
     },
     "backward_and_empty": {
-      "totalCount": 4,
+      "totalCount": 5,
     },
     "backward_name_equalTo_backward2": {
       "nodes": [
@@ -9108,10 +9108,10 @@ exports[`relations.graphql 1`] = `
       ],
     },
     "backward_not_or_empty": {
-      "totalCount": 4,
+      "totalCount": 5,
     },
     "backward_or_empty": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "childrenExist_false": {
       "nodes": [
@@ -9303,10 +9303,10 @@ exports[`relations.graphql 1`] = `
       ],
     },
     "children_every_or_empty": {
-      "totalCount": 3,
+      "totalCount": 5,
     },
     "children_none_and_empty": {
-      "totalCount": 3,
+      "totalCount": 5,
     },
     "children_none_name_equalTo_child2": {
       "nodes": [
@@ -9396,7 +9396,7 @@ exports[`relations.graphql 1`] = `
       "totalCount": 5,
     },
     "children_some_and_empty": {
-      "totalCount": 2,
+      "totalCount": 5,
     },
     "children_some_name_equalTo_child2": {
       "nodes": [
@@ -9489,7 +9489,7 @@ exports[`relations.graphql 1`] = `
       ],
     },
     "children_some_or_empty": {
-      "totalCount": 0,
+      "totalCount": 5,
     },
     "filterableClosuresByDescendantId_some_filterableByAncestorId_name_equalTo_Test": {
       "nodes": [

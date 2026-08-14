@@ -17,15 +17,15 @@ query {
   jsonb_containsAnyKeys_empty: allFilterables(filter: { jsonb: { containsAnyKeys: [] } }) {
     totalCount
   }
-  # `and: []` evaluates to true
+  # `and: []` is ignored when resolving the SQL query
   logical_and_empty: allFilterables(filter: { and: [] }) {
     totalCount
   }
-  # `or: []` evaluates to false
+  # `or: []` is ignored when resolving the SQL query
   logical_or_empty: allFilterables(filter: { or: [] }) {
     totalCount
   }
-  # `not: {and: [{or: []}], or: [{and: []}, {or: []}]}` evaluates to true
+  # all of this nested logic is ignored when resolving the SQL query
   logical_nested: allFilterables(
     filter: { not: { and: [{ or: [] }], or: [{ and: [] }, { or: [] }] } }
   ) {
